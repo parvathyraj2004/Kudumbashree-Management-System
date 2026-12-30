@@ -1,72 +1,47 @@
 # Kudumbashree Management System
 
-A web-based management system built for **SNGM Arts and Science College** (BCA mini project) to computerize Kudumbashree unit operations, replacing manual paper-based registers with structured records for weekly savings, attendance, loans, payments, and community activities[cite: 15, 16, 18, 19, 45, 46, 47, 48, 49].
+A web-based management system built for **SNGM Arts and Science College** (BCA mini project) to computerize Kudumbashree unit operations, replacing manual paper-based registers with structured records for weekly savings, attendance, loans, payments, and community activities.
 
 ## Project Overview
 
-Kudumbashree units traditionally maintain weekly collections, attendance, and member records on paper, creating risks of data loss, manual errors, and slow retrieval[cite: 16, 18, 19]. This project digitizes unit administration so members and unit leaders can track deposits, view attendance, apply for loans, and stay updated on sector programmes[cite: 16, 19, 52].
+Kudumbashree units traditionally maintain weekly collections, attendance, and member records on paper, creating risks of data loss, manual errors, and slow retrieval. This project digitizes unit administration so members and unit leaders can track deposits, view attendance, apply for loans, and stay updated on sector programmes.
 
 ## Problem Statement
 
-- Manual registers are time-consuming, prone to errors, and vulnerable to loss or damage[cite: 16, 19].
-- Searching historical member accounts, weekly savings, and loan statuses is inefficient without centralized indexing[cite: 16, 19, 47, 49].
-- Coordinating weekly thrift/fund entries, loan approvals, and unit activities requires excessive paperwork[cite: 19, 20, 28, 31].
+- Manual registers are time-consuming, prone to errors, and vulnerable to loss or damage.
+- Searching historical member accounts, weekly savings, and loan statuses is inefficient without centralized indexing.
+- Coordinating weekly thrift/fund entries, loan approvals, and unit activities requires excessive paperwork.
 
 ## Objectives
 
 - Computerize Kudumbashree unit workflows to reduce paperwork, time, and operational overhead.
-- Maintain centralized, searchable member records with quick ID-based retrieval and updates[cite: 16, 20, 41].
-- Track weekly savings (Thrift, Onam fund, Bank, Chitty), attendance, loans, and repayments accurately[cite: 29, 31, 47, 48, 49].
-- Provide role-based access for unit administrators and members through an accessible interface[cite: 16, 20, 52].
+- Maintain centralized, searchable member records with quick ID-based retrieval and updates.
+- Track weekly savings (Thrift, Onam fund, Bank, Chitty), attendance, loans, and repayments accurately.
+- Provide role-based access for unit administrators and members through an accessible interface.
 
 ## Technologies Used
 
-- **Frontend:** HTML, CSS, JavaScript, Bootstrap[cite: 36, 51, 52]
-- **Backend:** Python (Django)[cite: 36, 62, 63]
-- **Database:** MySQL (designed in MySQL Workbench; normalized to 1NF, 2NF, 3NF)[cite: 36, 39, 41, 43]
-- **IDE / Tools:** Visual Studio Code, MySQL Administrator / Workbench[cite: 37, 39, 41]
-- **Environment:** 64-bit OS (documented hardware baseline: Intel Pentium Dual Core, 320 GB HDD)[cite: 36]
-
+- **Frontend:** HTML, CSS, JavaScript, Bootstrap.
+- **Backend:** Python (Django).
+- **Database:** MySQL (designed in MySQL Workbench; normalized to 1NF, 2NF, 3NF).
+- **IDE / Tools:** Visual Studio Code, MySQL Administrator / Workbench.
+- **Environment:** 64-bit OS (documented hardware baseline: Intel Pentium Dual Core, 320 GB HDD).
 ## System Modules
 
 ### Admin Management Module (President / Secretary)
-- Login and user management (view, approve, delete users; view/delete staff routes in URL config)[cite: 52, 64]
-- Add and view member attendance[cite: 28, 52, 64]
-- Weekly collection summary and thrift summary[cite: 28, 52, 64]
-- Manage weekly user payments and view weekly payments[cite: 28, 52, 64]
-- View, approve, or reject loans and set loan duration[cite: 28, 52, 64]
-- Add and view sector activities[cite: 28, 52, 64]
+- Login and user management (view, approve, delete users; view/delete staff routes in URL config).
+- Add and view member attendance.
+- Weekly collection summary and thrift summary.
+- Manage weekly user payments and view weekly payments.
+- View, approve, or reject loans and set loan duration.
+- Add and view sector activities.
 
 ### User Management Module (Unit Members)
-- Register, log in, and view/edit profile[cite: 30, 52, 64]
-- View attendance records[cite: 30, 52, 64]
-- Add and view weekly savings (Thrift, Onam fund, etc.)[cite: 30, 31, 52, 65]
-- Apply for loans and view loan status / repayment history[cite: 30, 31, 52, 64, 65]
-- View activities and log out[cite: 30, 52, 65]
-
-## System Architecture
-
-```text
-   [Admin (President/Secretary)]             [Member (User)]
-                 │                                   │
-                 ▼                                   ▼
-┌─────────────────────────────────────────────────────────────────┐
-│               Kudumbashree Management System                    │
-│  ┌───────────────────────────────────────────────────────────┐  │
-│  │  Web UI (HTML, CSS, JS, Bootstrap Templates)              │  │
-│  └──────────────────────────┬────────────────────────────────┘  │
-│                             ▼                                   │
-│  ┌───────────────────────────────────────────────────────────┐  │
-│  │  Python / Django Application (URLs, Views, Auth, Forms)   │  │
-│  │   ├── Member & Admin Workflows                            │  │
-│  │   ├── Savings, Loan & Repayment Logic                     │  │
-│  │   └── Attendance & Activity Management                    │  │
-│  └──────────────────────────┬────────────────────────────────┘  │
-│                             ▼                                   │
-│  ┌───────────────────────────────────────────────────────────┐  │
-│  │  MySQL Database (7 Core Tables, 1NF–3NF)                  │  │
-│  └───────────────────────────────────────────────────────────┘  │
-└─────────────────────────────────────────────────────────────────┘
+- Register, log in, and view/edit profile.
+- View attendance records.
+- Add and view weekly savings (Thrift, Onam fund, etc.).
+- Apply for loans and view loan status / repayment history.
+- View activities and log out.
 
 ## Database Design
 
@@ -85,7 +60,7 @@ Structured around seven core entities normalized up to **3NF** using MySQL Workb
 ## Methodology
 
 1. **System Analysis & Feasibility Study:** Evaluated manual record-keeping pain points and checked technical, operational, and economic feasibility.
-2. **Design & Modeling:** Created Level 0, Level 1, and Level 2 DFDs (Admin & User), a Hierarchical Chart, and a Gantt Chart (`28-04-25` to `03-07-25`).
+2. **Design & Modeling:** Created Level 0, Level 1, and Level 2 DFDs (Admin & User), a Hierarchical Chart, and a Gantt Chart.
 3. **Database Schema:** Modeled normalized tables and constraints for users, savings, loans, payments, attendance, and activities.
 4. **Implementation:** Configured Django routing (`urls.py`), role-based views, and Bootstrap templates (`Admin.html`, `User.html`).
 5. **Testing:** Verified login validation, edge cases, and module flows through Unit, Integration, System, and User Acceptance Testing (`T1`–`T6` documented).
